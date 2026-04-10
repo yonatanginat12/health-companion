@@ -28,7 +28,7 @@ export default function DashboardPage() {
         {/* Metric Rings */}
         <Card className="mb-5">
           <h2 className="text-sm font-semibold text-slate-700 mb-4">Current Health Metrics</h2>
-          <div className="flex justify-around flex-wrap gap-4">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 justify-items-center">
             <MetricRing
               label="Weight"
               value={b.weightKg}

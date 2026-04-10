@@ -12,8 +12,10 @@ export default function OnboardingLayout({ children }: { children: React.ReactNo
           </div>
           <span className="text-xs text-slate-400">Demo Mode</span>
         </div>
-        <div className="flex-1 flex items-start justify-center pt-8 pb-12 px-4">
-          {children}
+        <div className="flex-1 overflow-y-auto">
+          <div className="flex items-start justify-center min-h-full pt-6 pb-10 px-4">
+            {children}
+          </div>
         </div>
       </div>
     </OnboardingProvider>

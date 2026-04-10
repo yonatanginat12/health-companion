@@ -1,10 +1,17 @@
-import type { Metadata } from 'next'
+import type { Metadata, Viewport } from 'next'
 import './globals.css'
 import { DemoProvider } from '@/context/DemoContext'
 
 export const metadata: Metadata = {
   title: 'HealthPath — Weight Loss & Metabolic Health',
   description: 'Your personalized health transformation journey',
+}
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  maximumScale: 1,
+  userScalable: false,
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

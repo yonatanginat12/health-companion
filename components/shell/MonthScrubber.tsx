@@ -4,10 +4,10 @@ import { cn } from '@/lib/utils'
 
 const KEY_MONTHS = [
   { month: 0, label: 'Start' },
-  { month: 3, label: 'Supplements' },
+  { month: 3, label: 'Supp.' },
   { month: 6, label: 'GLP-1' },
-  { month: 10, label: 'Tapering' },
-  { month: 14, label: 'Goal!' },
+  { month: 10, label: 'Taper' },
+  { month: 14, label: 'Goal' },
 ]
 
 const PHASE_COLORS = [
@@ -26,7 +26,7 @@ export function MonthScrubber() {
     ?? PHASE_COLORS[PHASE_COLORS.length - 1].color
 
   return (
-    <div className="flex flex-col gap-1 min-w-0 w-64">
+    <div className="flex flex-col gap-1 min-w-0 w-full max-w-xs">
       <div className="flex items-center justify-between text-xs text-slate-500">
         <span className="font-medium" style={{ color: currentColor }}>Month {currentMonth}</span>
         <span className="truncate text-right max-w-32">{currentPhase.label}</span>

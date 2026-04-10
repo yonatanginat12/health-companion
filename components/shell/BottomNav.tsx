@@ -68,8 +68,8 @@ export function BottomNav() {
       )}
 
       {/* Bottom bar */}
-      <nav className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white border-t border-slate-100 safe-area-bottom">
-        <div className="flex items-stretch h-16">
+      <nav className="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-white border-t border-slate-100 " style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}>
+        <div className="flex items-stretch h-14">
           {PRIMARY_TABS.map(({ href, label, icon }) => {
             const isActive = pathname === href || pathname.startsWith(href + '/')
             return (
