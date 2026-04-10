@@ -1,0 +1,81 @@
+import type { ChatMessage } from '@/types/health'
+
+export const PLAN_CHAT_SCRIPT: ChatMessage[] = [
+  {
+    id: 'msg-1',
+    role: 'assistant',
+    content: "Hi Alex! I've reviewed your health data and blood work. Your main challenges are:\n\n• **Weight:** 95kg → target 75kg (BMI 30 → 23.7)\n• **Cholesterol:** 245 mg/dL (high) — LDL at 162\n• **Blood Sugar:** 108 mg/dL (pre-diabetic range)\n• **Blood Pressure:** 138/88 (pre-hypertension)\n\nThe good news: all of these are reversible with the right plan. Let's build it together. What feels most urgent to you?",
+    timestamp: '2024-01-15T10:00:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-2',
+    role: 'user',
+    content: "Honestly, I'm most worried about the cholesterol and blood sugar. My dad had a heart attack at 52. Weight is secondary but I know it's all connected.",
+    timestamp: '2024-01-15T10:01:30Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-3',
+    role: 'assistant',
+    content: "That context is really important — thank you for sharing. Family history of heart disease elevates your risk, which makes addressing cholesterol and blood sugar the priority. Here's the good news: **diet changes alone can reduce LDL by 20–30%** and improve blood sugar significantly.\n\nFor diet, I'd recommend the **Mediterranean diet** — it's the most evidence-backed approach for your specific markers. It focuses on:\n- Olive oil, nuts, and fish as fat sources\n- Legumes and whole grains as carbs\n- Plenty of vegetables\n\nAre you a good cook, or would meal plans be more helpful?",
+    timestamp: '2024-01-15T10:02:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-4',
+    role: 'user',
+    content: "I can follow a meal plan but I'm not great at cooking from scratch. I eat out probably 3-4 times a week for work lunches.",
+    timestamp: '2024-01-15T10:03:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-5',
+    role: 'assistant',
+    content: "Perfect — that's very workable. I'll build your plan around **simple home meals for dinner + breakfasts**, with guidelines for **making smart choices when eating out** (Mediterranean-friendly options exist in most restaurants — grilled fish, salads with olive oil, Greek food, etc.).\n\nCalorie target: **1,800 kcal/day** — a modest deficit that's sustainable. Now let's talk exercise. How active are you currently?",
+    timestamp: '2024-01-15T10:04:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-6',
+    role: 'user',
+    content: "Pretty sedentary honestly. I walk maybe 3,000 steps a day at the office. No gym habit. I used to play tennis in my 20s.",
+    timestamp: '2024-01-15T10:05:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-7',
+    role: 'assistant',
+    content: "Your tennis background is an asset — your body remembers movement. But let's start conservative and build momentum rather than burning out.\n\n**Month 1–3 Exercise Plan:**\n- 🚶 **Brisk walking 30 min**, 5x/week (this is the single most evidence-backed thing for your markers)\n- 💪 **Strength training 2x/week** (bodyweight + dumbbells, 30 min)\n\nBy month 3, we'll increase intensity. Does this feel doable given your schedule?",
+    timestamp: '2024-01-15T10:06:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-8',
+    role: 'user',
+    content: "Yes, that feels manageable. Morning walks before work could work. When should I expect to see results on the blood tests?",
+    timestamp: '2024-01-15T10:07:30Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-9',
+    role: 'assistant',
+    content: "Great question. Here's a realistic timeline:\n\n**Month 1–2:** Energy improves, blood pressure starts dropping, sleep improves\n**Month 3:** First bloodwork check — expect LDL down 15–20 points, weight -5 to -7kg\n**Month 6:** Significant cholesterol improvement. Blood sugar should be trending toward normal\n**Month 12:** Goal: all markers in healthy range\n\nI'll set formal **check-in milestones at months 3, 6, 10, and 12** where we review bloodwork and adjust the plan if needed. Sound good?",
+    timestamp: '2024-01-15T10:08:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-10',
+    role: 'user',
+    content: "That sounds great. Let's do it.",
+    timestamp: '2024-01-15T10:09:00Z',
+    context: 'plan_building',
+  },
+  {
+    id: 'msg-11',
+    role: 'assistant',
+    content: "Your personalized plan is ready. Here's what's activated:\n\n✅ **Mediterranean Diet** — 1,800 kcal/day with meal guidelines\n✅ **Walking Program** — 30 min × 5x/week\n✅ **Strength Training** — 2x/week full body\n✅ **Sleep Protocol** — 10:30pm bedtime, no screens\n✅ **Check-ins** — Months 3, 6, 10, 12\n\n**Your first goal:** Reach 89kg by month 3 (April 15, 2024). You've got this, Alex. Let's make your dad's story different from yours. 💪",
+    timestamp: '2024-01-15T10:10:00Z',
+    context: 'plan_building',
+  },
+]
