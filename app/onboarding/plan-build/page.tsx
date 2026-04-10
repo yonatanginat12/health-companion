@@ -38,17 +38,17 @@ export default function PlanBuildPage() {
           <PlanBuilderChat onComplete={() => setPlanReady(true)} />
         </div>
 
-        {planReady && (
-          <div className="px-6 pb-5 pt-3 border-t border-slate-100 shrink-0 flex items-center justify-between gap-3">
-            <p className="text-xs text-slate-400">Your 14-month plan is locked in</p>
-            <button
-              onClick={() => router.push('/onboarding/plan-tour')}
-              className="px-5 py-2.5 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity"
-            >
-              Review My Plan →
-            </button>
-          </div>
-        )}
+        <div className="px-6 pb-5 pt-3 border-t border-slate-100 shrink-0 flex items-center justify-between gap-3">
+          <p className="text-xs text-slate-400">
+            {planReady ? 'Your 14-month plan is locked in' : 'Skip the discussion and go straight to your plan'}
+          </p>
+          <button
+            onClick={() => router.push('/onboarding/plan-tour')}
+            className="px-5 py-2.5 bg-gradient-to-r from-emerald-500 to-teal-500 text-white rounded-xl font-semibold text-sm hover:opacity-90 transition-opacity shrink-0"
+          >
+            {planReady ? 'Review My Plan →' : 'Skip →'}
+          </button>
+        </div>
       </div>
     </div>
   )
